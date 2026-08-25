@@ -1,3 +1,7 @@
+# Checks basic information of the files
+# Make sure all files contain beneficiary ID
+
+
 import pandas as pd
 from pathlib import Path
 
